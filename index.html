@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Print Now</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f5f5f5;
+}
+
+/* الهيدر */
+header{
+    background:linear-gradient(90deg,#ff7a00,#ffb300,#1f2937);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+/* زر واتساب */
+.whatsapp{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:10px;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+.whatsapp:hover{
+    background:#1ebe5d;
+}
+
+/* المنتجات */
+.products-title{
+    text-align:center;
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    width:260px;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+.card img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.price{
+    color:#ff7a00;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+/* موبايل */
+@media(max-width:600px){
+    .card{
+        width:90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Print Now</h1>
+<p>كل ما تحتاجه من خدمات الطباعة</p>
+
+<!-- زر واتساب عام -->
+<a class="whatsapp" href="https://wa.me/201091319194" target="_blank">
+تواصل معنا واتساب 📞
+</a>
+
+</header>
+
+<h2 class="products-title">منتجاتنا</h2>
+
+<section class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="كروت">
+<h3>كروت شخصية</h3>
+<p>تصميم احترافي بجودة عالية</p>
+<div class="price">50 جنيه</div>
+<a class="whatsapp" href="https://wa.me/201091319194?text=عايز%20أطلب%20كروت%20شخصية" target="_blank">
+اطلب الآن
+</a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="دفاتر">
+<h3>دفاتر</h3>
+<p>دفاتر مخصصة حسب الطلب</p>
+<div class="price">70 جنيه</div>
+<a class="whatsapp" href="https://wa.me/201091319194?text=عايز%20أطلب%20دفاتر" target="_blank">
+اطلب الآن
+</a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="يفط">
+<h3>يفط وبانرات</h3>
+<p>طباعة بأعلى جودة</p>
+<div class="price">150 جنيه</div>
+<a class="whatsapp" href="https://wa.me/201091319194?text=عايز%20أطلب%20يفط%20وبانرات" target="_blank">
+اطلب الآن
+</a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="تيشيرت">
+<h3>تيشيرتات</h3>
+<p>اسمك ورقمك على التيشيرت</p>
+<div class="price">120 جنيه</div>
+<a class="whatsapp" href="https://wa.me/201091319194?text=عايز%20أطلب%20تيشيرت" target="_blank">
+اطلب الآن
+</a>
+</div>
+
+</section>
+
+</body>
+</html>
